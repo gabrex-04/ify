@@ -245,7 +245,7 @@ function App() {
         <p>We can’t wait to share this special day with you.</p>
         <p className="footer-hashtag">#ChiomaIfeanyi</p>
         <span className="footer-rule" />
-        <p className="credit">Made with <span>♥</span> by <a href="https://wa.me/2347089795617" target="_blank" rel="noreferrer">Celebrity Invites</a></p>
+        <p className="credit">Made with <span>♥</span> by <a href="https://wa.me/2349169470676" target="_blank" rel="noreferrer">Polarstar Digital Services</a></p>
       </footer>
 
       <button className={`music-button ${musicOn ? 'music-playing' : ''}`} onClick={toggleMusic} aria-label={musicOn ? 'Pause Ugoccie background music' : 'Play Ugoccie background music'} title={musicOn ? 'Pause Ugoccie background music' : 'Play Ugoccie background music'}>
